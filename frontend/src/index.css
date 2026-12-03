@@ -1,0 +1,91 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens extracted from Figma (file cKCiZlPIDoopDP0dZgJAhl).
+ * Use these tokens only; never hard-code hex values in components.
+ */
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* Surfaces */
+  --color-canvas: #f5f4f0; /* page background (cream) */
+  --color-sidebar: #fafaf7; /* sidebar and table sub-header */
+  --color-surface: #ffffff; /* cards, context bar, inputs */
+  --color-subtle: #f7faf8; /* secondary boxes (e.g. documents for AI) */
+  --color-chip: #eff2ed; /* status chips, avatar, unit grade cells */
+
+  /* Borders */
+  --color-line: #dfe5df; /* default border */
+  --color-line-strong: #dee5e1; /* modals, button borders */
+  --color-line-soft: #d9e3de; /* sidebar "current subject" dividers */
+
+  /* Text */
+  --color-ink: #243b3a; /* primary text */
+  --color-muted: #657572; /* secondary text */
+  --color-muted-strong: #52645e; /* table column headings */
+
+  /* Institutional green */
+  --color-primary: #126f65; /* primary buttons, links, active nav */
+  --color-primary-soft: #e6f2ed; /* active nav bg, icon tiles, info boxes */
+  --color-primary-deep: #0d514b; /* table header band, unit grades */
+
+  /* Error / destructive */
+  --color-danger: #9b3732; /* "Cerrar sesión", destructive labels */
+  --color-danger-solid: #a63932; /* destructive button fill */
+  --color-error: #b03f37; /* invalid values, error badge text */
+  --color-error-soft: #fbede8; /* invalid input / error badge bg */
+
+  /* Warning / pending */
+  --color-warning: #875818; /* pending values, warning text */
+  --color-warning-strong: #925c10; /* "Sin unidad asociada" */
+  --color-warning-soft: #fff4df; /* pending input / warning badge & banner bg */
+
+  /* Radii */
+  --radius-sm: 6px; /* score inputs, badges, modal buttons */
+  --radius-md: 8px; /* buttons, selects, nav items, info boxes */
+  --radius-lg: 10px; /* dropdown panels, chat */
+  --radius-xl: 12px; /* cards, table container, modals */
+
+  /* Type scale (line-height 1.45 unless noted) */
+  --text-micro: 10px;
+  --text-micro--line-height: 1.45;
+  --text-caption: 11px;
+  --text-caption--line-height: 1.45;
+  --text-label: 12px;
+  --text-label--line-height: 1.45;
+  --text-body: 13px;
+  --text-body--line-height: 1.45;
+  --text-body-lg: 14px;
+  --text-body-lg--line-height: 1.45;
+  --text-grade: 15px;
+  --text-grade--line-height: 1.45;
+  --text-subject: 17px;
+  --text-subject--line-height: 1.45;
+  --text-section: 18px;
+  --text-section--line-height: 1.45;
+  --text-brand: 19px;
+  --text-brand--line-height: 1.45;
+  --text-card-title: 22px;
+  --text-card-title--line-height: 1.45;
+  --text-modal-title: 24px;
+  --text-modal-title--line-height: 1.45;
+  --text-page-title: 30px;
+  --text-page-title--line-height: 1.2;
+  --text-page-title--letter-spacing: -0.0267em;
+
+  /* Layout */
+  --spacing-sidebar: 224px;
+  --spacing-context-bar: 76px;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+}

@@ -1,0 +1,14 @@
+# Local PostgreSQL for development: `docker compose up -d`
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: gradebook
+      POSTGRES_USER: gradebook
+      POSTGRES_PASSWORD: gradebook
+    ports:
+      - "5432:5432"
+    volumes:
+      - gradebook-data:/var/lib/postgresql/data
+volumes:
+  gradebook-data:
