@@ -32,7 +32,7 @@ backend/              Spring Boot 4.2 (Java 21) + Spring Data JPA + Flyway + Pos
 ```
 
 Comandos:
-- Frontend: `cd frontend && npm run dev` (http://localhost:5173, proxy `/api` → `:8080`), `npm run build`, `npm run typecheck`, `npm test` (vitest).
+- Frontend (PowerShell): `cd frontend; npm.cmd ci; npm.cmd run dev` (http://localhost:5173, proxy `/api` → `:8080`), `npm.cmd run build`, `npm.cmd run typecheck`, `npm.cmd test` (vitest). On other shells, `npm` can replace `npm.cmd`.
 - Demo: entrar con «Entrar con la cuenta de ejemplo» (`elena.romero@colegio.edu` / `Salesianos#2026`). «Restaurar datos de ejemplo» en el pie de página recarga los datos de los mockups.
 - Backend: `cd backend && .\mvnw.cmd spring-boot:run` (API en `http://localhost:8080/api`), `mvn test`.
 - Variables BD: `DB_URL`, `DB_USER`, `DB_PASSWORD` (por defecto `gradebook`/`gradebook` en `localhost:5432/gradebook`).
