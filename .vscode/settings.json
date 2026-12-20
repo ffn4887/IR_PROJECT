@@ -1,3 +1,5 @@
 {
-    "java.compile.nullAnalysis.mode": "automatic"
+    "java.compile.nullAnalysis.mode": "automatic",
+    "maven.executable.path": "${workspaceFolder}/backend/mvnw.cmd",
+    "java.import.maven.enabled": true
 }

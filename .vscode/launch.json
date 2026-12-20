@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Salesianos Backend",
+            "request": "launch",
+            "mainClass": "es.salesianos.gradebook.GradebookApplication",
+            "projectName": "gradebook-backend",
+            "cwd": "${workspaceFolder}/backend"
+        }
+    ]
+}
